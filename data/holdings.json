@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T14:15:34.805Z",
+  "updatedAt": "2026-12-09T13:41:44.232Z",
   "reportDate": "2026-09-30",
   "filingDate": "2026-11-16",
   "accession": "0001193125-26-463399",
-  "quoteTime": "Dec 7, 2026 9:15 AM ET",
+  "quoteTime": "Dec 9, 2026 8:41 AM ET",
   "source": {
     "holdings": "SEC EDGAR Form 13F-HR (CIK 0001067983)",
     "prices": "Nasdaq official quote API"
@@ -11,9 +11,9 @@
   "summary": {
     "count": 27,
     "totalReport": 304196581325,
-    "totalCurrent": 309725585592.0087,
-    "totalDayChange": 1666378840.5087004,
-    "dayChangePct": 0.5409281086193625
+    "totalCurrent": 310046549915.80896,
+    "totalDayChange": 177185871.639,
+    "dayChangePct": 0.05718082914893879
   },
   "holdings": [
     {
@@ -29,11 +29,11 @@
       ],
       "shares": 227917808,
       "reportValue": 75901188420,
-      "price": 347.885,
-      "changePct": 0.58,
-      "quoteTs": "Dec 7, 2026 9:15 AM ET",
-      "currentValue": 79289186636.08,
-      "dayChange": 459254383.12
+      "price": 353.3033,
+      "changePct": -0.21,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 80524113695.1664,
+      "dayChange": -170186227.23360002
     },
     {
       "name": "美国运通",
@@ -48,11 +48,11 @@
       ],
       "shares": 151610700,
       "reportValue": 46104813870,
-      "price": 309,
-      "changePct": -0.01,
-      "quoteTs": "Dec 7, 2026 9:12 AM ET",
-      "currentValue": 46847706300,
-      "dayChange": -6064428
+      "price": 310.8658,
+      "changePct": 0.32,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 47130581544.06,
+      "dayChange": 149457828.06
     },
     {
       "name": "可口可乐",
@@ -67,11 +67,11 @@
       ],
       "shares": 400000000,
       "reportValue": 34432000000,
-      "price": 96.61,
-      "changePct": 0.93,
-      "quoteTs": "Dec 7, 2026 9:15 AM ET",
-      "currentValue": 38644000000,
-      "dayChange": 356000000
+      "price": 97.09,
+      "changePct": 0.04,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 38836000000,
+      "dayChange": 16000000
     },
     {
       "name": "谷歌",
@@ -88,11 +88,11 @@
       ],
       "shares": 105979600,
       "reportValue": 36374651401,
-      "price": 289.26,
-      "changePct": 1.43,
-      "quoteTs": "Dec 7, 2026 9:15 AM ET",
-      "currentValue": 30655659096,
-      "dayChange": 433456564
+      "price": 284.3832,
+      "changePct": -0.06,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 30138817782.719997,
+      "dayChange": -17677397.28
     },
     {
       "name": "美国银行",
@@ -107,11 +107,11 @@
       ],
       "shares": 455860908,
       "reportValue": 24812509222,
-      "price": 46.63,
-      "changePct": -0.36,
-      "quoteTs": "Dec 7, 2026 9:15 AM ET",
-      "currentValue": 21256794140.04,
-      "dayChange": -77496354.36
+      "price": 46.7932,
+      "changePct": 0.54,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 21331190640.2256,
+      "dayChange": 115423981.9056
     },
     {
       "name": "雪佛龙",
@@ -126,11 +126,11 @@
       ],
       "shares": 84375856,
       "reportValue": 17230393553,
-      "price": 213.2595,
-      "changePct": 0.45,
-      "quoteTs": "Dec 7, 2026 9:11 AM ET",
-      "currentValue": 17993952862.632,
-      "dayChange": 80114875.272
+      "price": 212.39,
+      "changePct": -0.03,
+      "quoteTs": "Dec 9, 2026 8:40 AM ET",
+      "currentValue": 17920588055.84,
+      "dayChange": -5062551.359999999
     },
     {
       "name": "西方石油",
@@ -145,11 +145,11 @@
       ],
       "shares": 264941431,
       "reportValue": 14656559963,
-      "price": 54.98,
-      "changePct": 0.77,
-      "quoteTs": "Dec 7, 2026 9:14 AM ET",
-      "currentValue": 14566479876.38,
-      "dayChange": 111275401.02
+      "price": 54.377,
+      "changePct": -0.08,
+      "quoteTs": "Dec 9, 2026 8:37 AM ET",
+      "currentValue": 14406720193.487001,
+      "dayChange": -11392481.533
     },
     {
       "name": "安达保险",
@@ -164,11 +164,11 @@
       ],
       "shares": 34249183,
       "reportValue": 11139546771,
-      "price": 377.5,
-      "changePct": 0.06,
-      "quoteTs": "Dec 7, 2026 12:03 AM ET",
-      "currentValue": 12929066582.5,
-      "dayChange": 7192328.43
+      "price": 379.26,
+      "changePct": 0.09,
+      "quoteTs": "Dec 9, 2026 8:39 AM ET",
+      "currentValue": 12989345144.58,
+      "dayChange": 11302230.39
     },
     {
       "name": "穆迪",
@@ -183,11 +183,11 @@
       ],
       "shares": 24669778,
       "reportValue": 11203286284,
-      "price": 496.5367,
-      "changePct": 1.01,
-      "quoteTs": "Dec 7, 2026 9:08 AM ET",
-      "currentValue": 12249450157.8526,
-      "dayChange": 122527386.39260001
+      "price": 503.64,
+      "changePct": 0.02,
+      "quoteTs": "Dec 9, 2026 8:38 AM ET",
+      "currentValue": 12424686991.92,
+      "dayChange": 2713675.58
     },
     {
       "name": "卡夫亨氏",
@@ -202,11 +202,11 @@
       ],
       "shares": 325634818,
       "reportValue": 7398423065,
-      "price": 25.8,
-      "changePct": 1.02,
-      "quoteTs": "Dec 7, 2026 9:06 AM ET",
-      "currentValue": 8401378304.400001,
-      "dayChange": 84665052.68
+      "price": 25.43,
+      "changePct": 0.36,
+      "quoteTs": "Dec 9, 2026 8:39 AM ET",
+      "currentValue": 8280893421.74,
+      "dayChange": 29307133.619999997
     },
     {
       "name": "达美航空",
@@ -221,10 +221,10 @@
       ],
       "shares": 64450000,
       "reportValue": 5378997000,
-      "price": 83.3,
+      "price": 79.36,
       "changePct": -0.1,
-      "quoteTs": "Dec 7, 2026 9:13 AM ET",
-      "currentValue": 5368685000,
+      "quoteTs": "Dec 9, 2026 8:35 AM ET",
+      "currentValue": 5114752000,
       "dayChange": -5156000
     },
     {
@@ -240,11 +240,11 @@
       ],
       "shares": 28697229,
       "reportValue": 5019719296,
-      "price": 167,
-      "changePct": 0.9,
-      "quoteTs": "Dec 7, 2026 8:16 AM ET",
-      "currentValue": 4792437243,
-      "dayChange": 42758871.21
+      "price": 161,
+      "changePct": 0.76,
+      "quoteTs": "Dec 9, 2026 8:15 AM ET",
+      "currentValue": 4620253869,
+      "dayChange": 35010619.38
     },
     {
       "name": "SiriusXM",
@@ -259,11 +259,11 @@
       ],
       "shares": 124807117,
       "reportValue": 3230008188,
-      "price": 33.6173,
-      "changePct": 0.05,
-      "quoteTs": "Dec 7, 2026 9:13 AM ET",
-      "currentValue": 4195678294.3241,
-      "dayChange": 2159163.1241
+      "price": 32.47,
+      "changePct": 0.56,
+      "quoteTs": "Dec 9, 2026 8:35 AM ET",
+      "currentValue": 4052487088.99,
+      "dayChange": 22465281.06
     },
     {
       "name": "克罗格",
@@ -278,11 +278,11 @@
       ],
       "shares": 35000000,
       "reportValue": 2051700000,
-      "price": 71.37,
-      "changePct": 1.52,
-      "quoteTs": "Dec 7, 2026 9:12 AM ET",
-      "currentValue": 2497950000,
-      "dayChange": 37450000
+      "price": 70.12,
+      "changePct": 0.88,
+      "quoteTs": "Dec 9, 2026 8:26 AM ET",
+      "currentValue": 2454200000,
+      "dayChange": 21350000
     },
     {
       "name": "莱纳建筑",
@@ -299,11 +299,11 @@
       ],
       "shares": 26587436,
       "reportValue": 2168384103,
-      "price": 78.9525,
-      "changePct": -0.9,
-      "quoteTs": "Dec 7, 2026 5:21 AM ET",
-      "currentValue": 2099144540.79,
-      "dayChange": -19076485.330000002
+      "price": 77.43,
+      "changePct": 1.45,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 2058665169.4800003,
+      "dayChange": 29512053.96
     },
     {
       "name": "VeriSign",
@@ -318,11 +318,11 @@
       ],
       "shares": 5922136,
       "reportValue": 1670101573,
-      "price": 340.37,
-      "changePct": 0.87,
-      "quoteTs": "Dec 7, 2026 9:08 AM ET",
-      "currentValue": 2015717430.32,
-      "dayChange": 17470301.2
+      "price": 325,
+      "changePct": -1.87,
+      "quoteTs": "Dec 9, 2026 8:41 AM ET",
+      "currentValue": 1924694200,
+      "dayChange": -36658021.84
     },
     {
       "name": "Liberty Live",
@@ -339,11 +339,11 @@
       ],
       "shares": 15573731,
       "reportValue": 1501530346,
-      "price": 111.93,
-      "changePct": 0,
-      "quoteTs": "Dec 7, 2026 7:35 AM ET",
-      "currentValue": 1743167710.8300002,
-      "dayChange": 0
+      "price": 110.89,
+      "changePct": -0.65,
+      "quoteTs": "Dec 8, 2026 7:30 PM ET",
+      "currentValue": 1726971030.59,
+      "dayChange": -11368823.629999999
     },
     {
       "name": "纽约时报",
@@ -358,11 +358,11 @@
       ],
       "shares": 15700000,
       "reportValue": 1000090000,
-      "price": 73.94,
-      "changePct": 1.36,
-      "quoteTs": "Dec 7, 2026 9:12 AM ET",
-      "currentValue": 1160858000,
-      "dayChange": 15543000
+      "price": 72.98,
+      "changePct": 0.03,
+      "quoteTs": "Dec 9, 2026 8:17 AM ET",
+      "currentValue": 1145786000,
+      "dayChange": 314000
     },
     {
       "name": "Ally Financial",
@@ -377,11 +377,11 @@
       ],
       "shares": 27000000,
       "reportValue": 1015740001,
-      "price": 37.06,
-      "changePct": 0.52,
-      "quoteTs": "Dec 7, 2026 9:12 AM ET",
-      "currentValue": 1000620000.0000001,
-      "dayChange": 5130000
+      "price": 36.89,
+      "changePct": 0.19,
+      "quoteTs": "Dec 9, 2026 7:10 AM ET",
+      "currentValue": 996030000,
+      "dayChange": 1890000.0000000002
     },
     {
       "name": "Bending Spoons",
@@ -413,11 +413,11 @@
       ],
       "shares": 5664793,
       "reportValue": 365662388,
-      "price": 80.36,
-      "changePct": -0.38,
-      "quoteTs": "Dec 7, 2026 7:45 AM ET",
-      "currentValue": 455222765.48,
-      "dayChange": -1756085.83
+      "price": 76.5,
+      "changePct": -0.27,
+      "quoteTs": "Dec 9, 2026 8:21 AM ET",
+      "currentValue": 433356664.5,
+      "dayChange": -1189606.53
     },
     {
       "name": "纽柯钢铁",
@@ -432,11 +432,11 @@
       ],
       "shares": 1580776,
       "reportValue": 369506390,
-      "price": 274.77,
-      "changePct": 0.22,
-      "quoteTs": "Dec 7, 2026 9:10 AM ET",
-      "currentValue": 434349821.52,
-      "dayChange": 964273.36
+      "price": 263.76,
+      "changePct": 0,
+      "quoteTs": "Dec 9, 2026 8:31 AM ET",
+      "currentValue": 416945477.76,
+      "dayChange": 0
     },
     {
       "name": "第一资本金融",
@@ -451,11 +451,11 @@
       ],
       "shares": 1150000,
       "reportValue": 222030500,
-      "price": 177.83,
-      "changePct": 0.42,
-      "quoteTs": "Dec 7, 2026 9:05 AM ET",
-      "currentValue": 204504500,
-      "dayChange": 851000
+      "price": 176.86,
+      "changePct": 0.39,
+      "quoteTs": "Dec 9, 2026 8:23 AM ET",
+      "currentValue": 203389000.00000003,
+      "dayChange": 793499.9999999999
     },
     {
       "name": "梅西百货",
@@ -470,11 +470,11 @@
       ],
       "shares": 7538800,
       "reportValue": 171658476,
-      "price": 20.2,
-      "changePct": -0.88,
-      "quoteTs": "Dec 7, 2026 4:14 AM ET",
-      "currentValue": 152283760,
-      "dayChange": -1356984
+      "price": 19.6,
+      "changePct": 0.46,
+      "quoteTs": "Dec 9, 2026 8:36 AM ET",
+      "currentValue": 147760480,
+      "dayChange": 678492
     },
     {
       "name": "NVR",
@@ -489,10 +489,10 @@
       ],
       "shares": 11112,
       "reportValue": 68387582,
-      "price": 5667.34,
+      "price": 5452.5,
       "changePct": 0,
-      "quoteTs": "Dec 7, 2026 9:01 AM ET",
-      "currentValue": 62975482.08,
+      "quoteTs": "Dec 9, 2026 8:31 AM ET",
+      "currentValue": 60588180,
       "dayChange": 0
     },
     {
@@ -508,11 +508,11 @@
       ],
       "shares": 433558,
       "reportValue": 19826607,
-      "price": 42.45,
-      "changePct": 2.64,
-      "quoteTs": "Dec 1, 2026 7:30 PM ET",
-      "currentValue": 18404537.1,
-      "dayChange": 472578.22000000003
+      "price": 41.125,
+      "changePct": -1.92,
+      "quoteTs": "Dec 9, 2026 8:05 AM ET",
+      "currentValue": 17830072.75,
+      "dayChange": -349014.19
     },
     {
       "name": "霍顿房屋",
@@ -527,11 +527,11 @@
       ],
       "shares": 3564,
       "reportValue": 487021,
-      "price": 149.62,
-      "changePct": 0,
-      "quoteTs": "Dec 7, 2026 7:38 AM ET",
-      "currentValue": 533245.68,
-      "dayChange": 0
+      "price": 147,
+      "changePct": 1.39,
+      "quoteTs": "Dec 9, 2026 8:34 AM ET",
+      "currentValue": 523908,
+      "dayChange": 7199.28
     }
   ]
 }
