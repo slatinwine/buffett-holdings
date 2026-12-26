@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:50:17.970Z",
+  "updatedAt": "2026-12-26T00:44:15.707Z",
   "reportDate": "2026-09-30",
   "filingDate": "2026-11-16",
   "accession": "0001193125-26-463399",
@@ -11,9 +11,9 @@
   "summary": {
     "count": 27,
     "totalReport": 304196581325,
-    "totalCurrent": 306156845624.5116,
-    "totalDayChange": 3184472935.3617005,
-    "dayChangePct": 1.0510770031922925
+    "totalCurrent": 306079057967.33997,
+    "totalDayChange": 3106685278.19,
+    "dayChangePct": 1.0254021680641696
   },
   "holdings": [
     {
@@ -29,11 +29,11 @@
       ],
       "shares": 227917808,
       "reportValue": 75901188420,
-      "price": 345.74,
-      "changePct": 0.97,
+      "price": 345.67,
+      "changePct": 0.95,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 78800302937.92,
-      "dayChange": 754407944.48
+      "currentValue": 78784348691.36,
+      "dayChange": 738453697.9200001
     },
     {
       "name": "美国运通",
@@ -48,11 +48,11 @@
       ],
       "shares": 151610700,
       "reportValue": 46104813870,
-      "price": 306.625,
-      "changePct": 1.35,
+      "price": 306.66,
+      "changePct": 1.36,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 46487630887.5,
-      "dayChange": 619329709.5
+      "currentValue": 46492937262,
+      "dayChange": 624636084
     },
     {
       "name": "可口可乐",
@@ -67,11 +67,11 @@
       ],
       "shares": 400000000,
       "reportValue": 34432000000,
-      "price": 94.16,
-      "changePct": 0.61,
+      "price": 94.07,
+      "changePct": 0.51,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 37664000000,
-      "dayChange": 227999999.99999997
+      "currentValue": 37628000000,
+      "dayChange": 192000000
     },
     {
       "name": "谷歌",
@@ -88,11 +88,11 @@
       ],
       "shares": 105979600,
       "reportValue": 36374651401,
-      "price": 292.99,
-      "changePct": 1.23,
+      "price": 292.91,
+      "changePct": 1.21,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 31050963004,
-      "dayChange": 378347172
+      "currentValue": 31042484636.000004,
+      "dayChange": 369868804
     },
     {
       "name": "美国银行",
@@ -107,11 +107,11 @@
       ],
       "shares": 455860908,
       "reportValue": 24812509222,
-      "price": 47.4799,
-      "changePct": 1.26,
+      "price": 47.45,
+      "changePct": 1.19,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 21644230325.7492,
-      "dayChange": 268912349.6292
+      "currentValue": 21630600084.600002,
+      "dayChange": 255282108.48000002
     },
     {
       "name": "雪佛龙",
@@ -145,11 +145,11 @@
       ],
       "shares": 264941431,
       "reportValue": 14656559963,
-      "price": 52.55,
-      "changePct": 1.19,
+      "price": 52.54,
+      "changePct": 1.17,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 13922672199.05,
-      "dayChange": 164263687.22
+      "currentValue": 13920022784.74,
+      "dayChange": 161614272.91
     },
     {
       "name": "安达保险",
@@ -164,11 +164,11 @@
       ],
       "shares": 34249183,
       "reportValue": 11139546771,
-      "price": 362.73,
-      "changePct": 0.63,
+      "price": 362.98,
+      "changePct": 0.7,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 12423206149.59,
-      "dayChange": 77403153.58
+      "currentValue": 12431768445.34,
+      "dayChange": 85965449.33
     },
     {
       "name": "穆迪",
@@ -183,11 +183,11 @@
       ],
       "shares": 24669778,
       "reportValue": 11203286284,
-      "price": 485.59,
-      "changePct": 0.75,
+      "price": 485.5,
+      "changePct": 0.73,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 11979397499.019999,
-      "dayChange": 88811200.8
+      "currentValue": 11977177219,
+      "dayChange": 86590920.78
     },
     {
       "name": "卡夫亨氏",
@@ -221,11 +221,11 @@
       ],
       "shares": 64450000,
       "reportValue": 5378997000,
-      "price": 84.325,
-      "changePct": 0.87,
+      "price": 84.25,
+      "changePct": 0.78,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 5434746250,
-      "dayChange": 46726250
+      "currentValue": 5429912500,
+      "dayChange": 41892500
     },
     {
       "name": "DaVita",
@@ -240,11 +240,11 @@
       ],
       "shares": 28697229,
       "reportValue": 5019719296,
-      "price": 165.3725,
-      "changePct": 1.34,
+      "price": 165.17,
+      "changePct": 1.22,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 4745732502.8025,
-      "dayChange": 62918674.582499996
+      "currentValue": 4739921313.929999,
+      "dayChange": 57107485.71
     },
     {
       "name": "SiriusXM",
@@ -278,11 +278,11 @@
       ],
       "shares": 35000000,
       "reportValue": 2051700000,
-      "price": 69.175,
-      "changePct": 1.31,
+      "price": 69.17,
+      "changePct": 1.3,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 2421125000,
-      "dayChange": 31325000
+      "currentValue": 2420950000,
+      "dayChange": 31150000
     },
     {
       "name": "VeriSign",
@@ -297,11 +297,11 @@
       ],
       "shares": 5922136,
       "reportValue": 1670101573,
-      "price": 342.53,
-      "changePct": 1.33,
+      "price": 342.37,
+      "changePct": 1.28,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 2028509244.08,
-      "dayChange": 26531169.28
+      "currentValue": 2027561702.32,
+      "dayChange": 25583627.520000003
     },
     {
       "name": "Liberty Live",
@@ -339,11 +339,11 @@
       ],
       "shares": 26587436,
       "reportValue": 2168384103,
-      "price": 63.17,
-      "changePct": -0.24,
+      "price": 63.16,
+      "changePct": -0.25,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 1679528332.1200001,
-      "dayChange": -3988115.4
+      "currentValue": 1679262457.76,
+      "dayChange": -4253989.76
     },
     {
       "name": "纽约时报",
@@ -358,11 +358,11 @@
       ],
       "shares": 15700000,
       "reportValue": 1000090000,
-      "price": 79.14,
-      "changePct": 0.94,
+      "price": 79.12,
+      "changePct": 0.92,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 1242498000,
-      "dayChange": 11618000
+      "currentValue": 1242184000,
+      "dayChange": 11304000
     },
     {
       "name": "Ally Financial",
@@ -413,11 +413,11 @@
       ],
       "shares": 1580776,
       "reportValue": 369506390,
-      "price": 275.85,
-      "changePct": 0.65,
+      "price": 275.76,
+      "changePct": 0.61,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 436057059.6,
-      "dayChange": 2797973.52
+      "currentValue": 435914789.76,
+      "dayChange": 2655703.6799999997
     },
     {
       "name": "路易斯安那太平洋",
@@ -432,11 +432,11 @@
       ],
       "shares": 5664793,
       "reportValue": 365662388,
-      "price": 69.03,
-      "changePct": 0.55,
+      "price": 69,
+      "changePct": 0.51,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 391040660.79,
-      "dayChange": 2152621.34
+      "currentValue": 390870717,
+      "dayChange": 1982677.5499999998
     },
     {
       "name": "第一资本金融",
@@ -451,11 +451,11 @@
       ],
       "shares": 1150000,
       "reportValue": 222030500,
-      "price": 171.87,
+      "price": 171.88,
       "changePct": 0.61,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 197650500,
-      "dayChange": 1196000
+      "currentValue": 197662000,
+      "dayChange": 1207500
     },
     {
       "name": "梅西百货",
@@ -470,11 +470,11 @@
       ],
       "shares": 7538800,
       "reportValue": 171658476,
-      "price": 18.02,
-      "changePct": -1.21,
+      "price": 18.01,
+      "changePct": -1.26,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 135849176,
-      "dayChange": -1658536
+      "currentValue": 135773788,
+      "dayChange": -1733924
     },
     {
       "name": "NVR",
@@ -527,11 +527,11 @@
       ],
       "shares": 3564,
       "reportValue": 487021,
-      "price": 131.58,
-      "changePct": 0.26,
+      "price": 131.49,
+      "changePct": 0.19,
       "quoteTs": "Dec 24, 2026",
-      "currentValue": 468951.12000000005,
-      "dayChange": 1211.76
+      "currentValue": 468630.36000000004,
+      "dayChange": 891
     }
   ]
 }
